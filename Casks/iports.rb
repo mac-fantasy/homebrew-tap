@@ -1,6 +1,6 @@
 cask "iports" do
-  version "0.8.0"
-  sha256 "8ea3bcb49d552d368d31754f6ef08d9b62b791c97c2e9241f8915ec159d55ab6"
+  version "0.9.0"
+  sha256 "52aa891ce660b4e464a4cb8eadc27d64b5524da29f62ba5e8a2239dfb71801e0"
 
   url "https://github.com/mac-fantasy/iPorts/releases/download/v#{version}/iPorts-#{version}-macos-universal.zip"
   name "iPorts"
