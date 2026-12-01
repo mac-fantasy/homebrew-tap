@@ -1,6 +1,6 @@
 cask "krill-desktop" do
-  version "0.2.1"
-  sha256 "81fbe8be3eaff199f402557e35d161e3d034c809dbfb9538aedfcbe162289f97"
+  version "0.2.2"
+  sha256 "f1dfb9bf80502ee57ea72eae201bab4b926317c61ee0dc4e5f1a332b5e7adcc7"
 
   url "https://github.com/mac-fantasy/krill-desktop/releases/download/v#{version}/Krill.Desktop-#{version}-macos-universal.zip"
   name "Krill Desktop"
